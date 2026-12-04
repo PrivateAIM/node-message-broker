@@ -21,7 +21,7 @@ management:
     web:
       exposure:
         # This property enables the openapi and swagger-ui endpoints to be exposed beneath the actuator base path.
-        include: "health,openapi,swagger-ui"
+        include: "health,info,openapi,swagger-ui"
   endpoint:
     health:
       probes:
