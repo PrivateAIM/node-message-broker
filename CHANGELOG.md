@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/PrivateAIM/node-message-broker/compare/v1.0.2...v1.1.0) (2026-12-04)
+
+
+### Features
+
+* add version info endpoint ([0ebfc74](https://github.com/PrivateAIM/node-message-broker/commit/0ebfc74ad51f6a4fd92833a34696469eaf2e2b8a))
+
 ## [1.0.2](https://github.com/PrivateAIM/node-message-broker/compare/v1.0.1...v1.0.2) (2026-11-21)
 
 
